@@ -1,0 +1,56 @@
+{
+  "linhas": {
+    "inversores": 90540,
+    "estacao": 8880,
+    "diario": 31
+  },
+  "inversores": 20,
+  "juncoes_sem_estacao": 240,
+  "prevalencia_baixa_performance": 0.0810441616766467,
+  "correlacao_energia_irradiacao": 0.9895293629155278,
+  "perda_total_kwh": 12256.980435370635,
+  "perda_total_R$": 6128.4902176853175,
+  "energia_media_falso_negativo_kwh": 2.9570519747576927,
+  "custo_falso_negativo_unitario_R$": 1.4785259873788463,
+  "modelo_regressao": "Arvore 12",
+  "regressao_metricas": {
+    "modelo": "Arvore",
+    "parametro": "12",
+    "mae_treino": 0.7012810775101046,
+    "rmse_treino": 1.3314705883361784,
+    "r2_treino": 0.9985129597180226,
+    "mae_teste": 0.8495751442623961,
+    "rmse_teste": 1.4828155700424035,
+    "r2_teste": 0.9981635414532295,
+    "gap_rmse": 0.15134498170622512
+  },
+  "custos_melhores_classificadores": [
+    {
+      "modelo": "KNN",
+      "parametro": "3",
+      "FP": 400,
+      "FN": 15,
+      "custo_FP_R$": 240.0,
+      "custo_FN_R$": 22.177889810682696,
+      "custo_total_R$": 262.1778898106827
+    },
+    {
+      "modelo": "Arvore",
+      "parametro": "None",
+      "FP": 218,
+      "FN": 20,
+      "custo_FP_R$": 130.79999999999998,
+      "custo_FN_R$": 29.570519747576927,
+      "custo_total_R$": 160.3705197475769
+    }
+  ],
+  "evento_sistemico_dia": "2026-10-14 00:00:00",
+  "inversores_abaixo_mediana_no_evento": 20,
+  "nulos_brutos": {
+    "inversores": 2563,
+    "estacao": 379,
+    "resumo": 0
+  },
+  "data_inicio": "2026-10-01 06:25:00",
+  "data_fim": "2026-10-31 18:35:00"
+}
