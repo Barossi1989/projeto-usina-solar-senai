@@ -18,7 +18,7 @@ No conjunto de teste, a melhor árvore classificadora em custo (profundidade ili
 
 - `projeto_usina_solar.ipynb`: notebook dividido explicitamente nas sete fases, com execução e visualizações.
 - `analise_usina.py`: pipeline completo, reproduzível e comentado.
-- `resultados/`: tabelas, gráficos, métricas, relatórios e matrizes de confusão gerados pela execução.
+- `resultados/`: EDA, resumo executivo, métricas agregadas de regressão/classificação e relatórios. Os gráficos e matrizes de confusão são gerados localmente ao executar o notebook.
 - `data/`: CSVs fornecidos para execução local. Não os envie ao GitHub; ultrapassam o limite de tamanho indicado pelo enunciado.
 - `roteiro_video_7min.md`: roteiro de apresentação, não substitui a gravação obrigatória.
 
@@ -41,7 +41,7 @@ Mantenha os três CSVs em `data/` com os nomes originais. Se baixar os arquivos 
 
 O enunciado informa que o link de download dos dados será publicado pelo professor. **Esse link não está no PDF enviado**; substitua este texto pelo link oficial quando estiver disponível. O ZIP de entrega deste trabalho contém uma cópia local dos CSVs para facilitar a execução, mas o repositório Git deve mantê-los fora do versionamento, como previsto em `.gitignore`.
 
-Sugestão de histórico: criar branches `fase/eda`, `fase/data-prep`, `fase/integracao`, `fase/performance` e `fase/modelagem`, com commits semânticos como `feat: cria indicadores de performance` e `docs: adiciona resumo executivo`. O projeto preparado inclui arquivos e roteiro, mas não pode criar o repositório público nem publicar branches sem uma conta/URL de destino.
+Repositório público: [github.com/Barossi1989/projeto-usina-solar-senai](https://github.com/Barossi1989/projeto-usina-solar-senai). O histórico já contém commits semânticos e branches de EDA e modelagem integradas à `main`. Para continuar o versionamento, use branches por etapa (`fase/data-prep`, `fase/integracao`, `fase/performance`) e registre mudanças reais antes de integrá-las à `main`.
 
 ## Dicionário dos atributos derivados
 
@@ -60,7 +60,7 @@ A estação inclui uma linha de texto `N row(s) affected` após os registros, re
 
 ## Links exigidos no AVA
 
-1. URL pública do repositório GitHub: **a criar e inserir**.
+1. URL pública do repositório GitHub: https://github.com/Barossi1989/projeto-usina-solar-senai
 2. URL pública do vídeo de até 7 minutos (Google Drive ou YouTube, modo leitor): **gravar e inserir**.
 
 Prazo descrito no enunciado: 25/01/2027, até 22h. Confirme data e regras no AVA antes do envio.
