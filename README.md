@@ -18,7 +18,7 @@ No conjunto de teste, a melhor árvore classificadora em custo (profundidade ili
 
 - `projeto_usina_solar.ipynb`: notebook dividido explicitamente nas sete fases, com execução e visualizações.
 - `analise_usina.py`: pipeline completo, reproduzível e comentado.
-- `resultados/`: EDA, resumo executivo, métricas agregadas de regressão/classificação e relatórios. Os gráficos e matrizes de confusão são gerados localmente ao executar o notebook.
+- `resultados/`: EDA, resumo executivo, métricas de modelos, relatórios, reconciliação diária de energia, PR por inversor/dia, ranking, diagnóstico e perdas por inversor. Os gráficos e matrizes de confusão são gerados localmente ao executar o notebook.
 - `data/`: CSVs fornecidos para execução local. Não os envie ao GitHub; ultrapassam o limite de tamanho indicado pelo enunciado.
 - `roteiro_video_7min.md`: roteiro de apresentação, não substitui a gravação obrigatória.
 
@@ -41,7 +41,7 @@ Mantenha os três CSVs em `data/` com os nomes originais. Se baixar os arquivos 
 
 O enunciado informa que o link de download dos dados será publicado pelo professor. **Esse link não está no PDF enviado**; substitua este texto pelo link oficial quando estiver disponível. O ZIP de entrega deste trabalho contém uma cópia local dos CSVs para facilitar a execução, mas o repositório Git deve mantê-los fora do versionamento, como previsto em `.gitignore`.
 
-Repositório público: [github.com/Barossi1989/projeto-usina-solar-senai](https://github.com/Barossi1989/projeto-usina-solar-senai). O histórico já contém commits semânticos e branches de EDA e modelagem integradas à `main`. Para continuar o versionamento, use branches por etapa (`fase/data-prep`, `fase/integracao`, `fase/performance`) e registre mudanças reais antes de integrá-las à `main`.
+Repositório público: [github.com/Barossi1989/projeto-usina-solar-senai](https://github.com/Barossi1989/projeto-usina-solar-senai). O histórico já contém commits semânticos e branches de EDA, modelagem e performance integradas à `main`, além da atualização documental. Para continuar o versionamento, use branches por etapa e registre mudanças reais antes de integrá-las à `main`.
 
 ## Dicionário dos atributos derivados
 
